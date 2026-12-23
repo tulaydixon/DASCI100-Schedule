@@ -1,0 +1,9 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DASCI 100 Lab Tentative Schedule (SP 2026)",
+    "section": "",
+    "text": "Important\n\n\n\nAll graded assignments must be submitted via our Canvas page. They will be due on Sundays by 11:59 pm.\nThis is a tentative schedule and will be regularly updated throughout the semester.\n\n\n\n\n\nWeeks\nDue Date\nTopics\nAssignments\n\n\n\n\n1\nJan 17\nIntroduction to the labs\n\nSyllabus Quiz (graded)\n\n\n\n2\nJan 24\nIntroduction to R and web-based tutorials\nDescriptive statistics\n\nLab 1 Tutorial\nLab 1 Quiz (graded)\n\n\n\n3\nJan 31\nData visualizations part 1\n\nLab 2 Tutorial\nLab 2 Quiz (graded)\n\n\n\n4\nFeb 7\nData visualizations part 2\n\nLab 3 Tutorial\nLab 3 Quiz (graded)\n\n\n\n5\nFeb 14\nData wrangling\n\nLab 4 Tutorial\nLab 4 Quiz (graded)\n\n\n\n6\nFeb 21\nNO LABS\n\n\n\n7\nFeb 28\nSetting up R and RStudio on your computers\n\nLab 5 Tutorial\nLab 5 Quiz (graded)\n\n\n\n8\nMar 7\nOne proportion z-test\n\nLab 6 Tutorial\nLab 6 Quiz (graded)\n\n\n\n9\nMar 14\nSPRING BREAK\n\n\n\n10\nMar 21\nTwo proportions z-test & chi-square test\n\nLab 7 Tutorial\nLab 7 Quiz (graded)\n\n\n\n11\nMar 28\nPublishing reproducible reports with Quarto\n\nLab 8 Tutorial\nLab 8 Quiz (graded)\n\n\n\n12\nApr 4\nNO LABS\n\n\n\n13\nApr 11\nT-tests\n\nLab 9 Tutorial\nLab 9 Quiz (graded)\n\n\n\n14\nApr 18\nANOVA\n\nLab 10 Tutorial\nLab 10 Quiz (graded)\n\n\n\n15\nApr 25\nLinear regression\nExit survey\n\nLab 11 Tutorial\nLab 11 Quiz (graded)\nExit Survey (graded)"
+  }
+]
