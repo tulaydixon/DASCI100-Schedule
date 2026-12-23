@@ -11,3 +11,26 @@ main.content {
 main.content > .callout:first-child {
   margin-top: 1rem;
 }
+
+/* Pin only the title banner (not the author block) while scrolling.
+   sticky-banner.html moves the banner out of #title-block-header so its
+   sticky range is the whole page. */
+.quarto-title-banner {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Quarto scopes this rule to #title-block-header; keep it after the move */
+.quarto-title-banner .quarto-title .title {
+  margin-bottom: 0;
+}
+
+/* Keep the TOC and anchor-link targets below the pinned banner */
+#quarto-margin-sidebar {
+  top: 10rem;
+}
+
+html {
+  scroll-padding-top: 10rem;
+}
