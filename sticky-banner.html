@@ -1,0 +1,10 @@
+<script>
+  // Move the title banner out of the title-block header so it can stay pinned
+  // (position: sticky) for the whole page, while the author block below it
+  // keeps the header's grid alignment and scrolls away normally.
+  (function () {
+    const header = document.getElementById("title-block-header");
+    const banner = header && header.querySelector(".quarto-title-banner");
+    if (banner) header.before(banner);
+  })();
+</script>
