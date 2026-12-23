@@ -1,0 +1,13 @@
+/* Tighten space between the title block and the first content */
+#title-block-header {
+  margin-bottom: 0;
+}
+
+main.content {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+main.content > .callout:first-child {
+  margin-top: 1rem;
+}

@@ -1,0 +1,38 @@
+# Quarto build output and caches
+/.quarto/
+_site/
+**/*.quarto_ipynb
+
+# Stray render artifacts (project output belongs in _site/)
+/site_libs/
+/*_files/
+/.luarc.json
+
+# R / RStudio session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# Credentials
+.Renviron
+.env
+.env.*
+.httr-oauth
+*.pem
+*.key
+rsconnect/
+
+# Course material (e.g., student data, grades, answer keys) ---
+private/
+
+# OS / editor / sync clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+Icon?
+~$*
+.~lock.*
+.dropbox
+.dropbox.attr
