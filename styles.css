@@ -34,3 +34,20 @@ main.content > .callout:first-child {
 html {
   scroll-padding-top: 10rem;
 }
+
+/* Light/dark toggle: Quarto floats it top-right (position: absolute), which
+   puts it underneath the pinned banner and lets it scroll away. Pin it above
+   the banner instead. */
+.quarto-color-scheme-toggle.top-right {
+  position: fixed;
+  z-index: 1001;
+}
+
+/* White, larger icon so it stands out against the blue banner in both modes
+   (Quarto's default size is 1rem) */
+.quarto-color-scheme-toggle.top-right .bi::before {
+  filter: brightness(0) invert(1);
+  width: 1.75rem;
+  height: 1.75rem;
+  background-size: 1.75rem 1.75rem;
+}

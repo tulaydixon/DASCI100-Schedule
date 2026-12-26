@@ -2,7 +2,11 @@
 title: "DASCI 100 Lab Tentative Schedule (Spring 2027)"
 author: "Dr. Tülay Dixon, Oxford College of Emory University"
 title-block-banner: True
-format: live-html
+format:
+  live-html:
+    theme:
+      light: default
+      dark: darkly
 css: styles.css
 include-after-body: sticky-banner.html
 engine: knitr
